@@ -12,6 +12,13 @@ Ein Setup, drei Clients:
 Alle Aufrufe laufen über den **SAIA**-Service – die Modelle laufen auf dem
 HPC-Cluster des GWDG, deine Code-Snippets und Prompts bleiben somit auf dem Campus.
 
+> **Freiwillig, auf eigene Verantwortung.** Dieses Setup ist ein optionales Angebot,
+> keine Pflicht für den Kurs — wer nicht installieren möchte, nutzt KI weiterhin ganz
+> normal im Browser-Chat, das bleibt jederzeit möglich. Die Software wird wie jede
+> Open-Source-Software ohne Gewährleistung bereitgestellt, siehe [LICENSE](LICENSE).
+> Quellcode ist komplett einsehbar — bei Unsicherheit gern vorher selbst durchlesen
+> oder in der Praktikumssitzung fragen.
+
 ## Voraussetzungen
 
 1. Ein Computer mit **macOS** oder **Windows**
