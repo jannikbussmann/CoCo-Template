@@ -1,0 +1,10 @@
+# Niemals committen: koennte Secrets enthalten
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
